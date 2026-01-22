@@ -158,7 +158,7 @@ CONTRACT_AUDIT_MODEL=qwen2.5:7b
 
 ## 🔧 常見問題排除 (Troubleshooting)
 
-**Q1: 前端顯示「白屏」或無法讀取數據？**
+**Q1: 前端顯示「白畫面」或無法讀取數據？**
 
 - **原因**：Python 後端回傳 `snake_case` (如 `overall_score`)，但 React 前端預期 `camelCase` (如 `overallScore`)。
 - **解法**：後端 `main.py` 已內建自動轉換器，請確保 API 回傳結構包含轉換後的駝峰欄位。
@@ -176,4 +176,5 @@ CONTRACT_AUDIT_MODEL=qwen2.5:7b
 **Q4: Error 804: forward compatibility...**
 
 - **原因**：NVIDIA 驅動版本過舊，不支援容器內的 CUDA 12.8。
+
 - **解法**：升級宿主機驅動至 **580+** 版本。
